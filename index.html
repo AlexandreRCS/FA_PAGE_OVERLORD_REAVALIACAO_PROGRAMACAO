@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Overlord</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-overlord fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#inicio">OVERLORD</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#personagens">Personagens</a></li>
+          <li class="nav-item"><a class="nav-link" href="#frases">Frases</a></li>
+          <li class="nav-item"><a class="nav-link" href="#temporadas">Temporadas</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="inicio">
+    <div class="container">
+      <h1>OVERLORD</h1>
+      <p class="subtitulo">O Rei Feiticeiro</p>
+      <p class="frase-hero">
+        Quando o servidor de Yggdrasil é desligado, Momonga acorda como o esqueleto
+        Ainz Ooal Gown, o Lorde Supremo da Grande Tumba de Nazarick.
+      </p>
+      <a href="#personagens" class="btn btn-warning">Ver Personagens</a>
+      <a href="#sobre" class="btn btn-outline-light ms-2">Conhecer a História</a>
+    </div>
+  </header>
+
+  <section id="sobre">
+    <div class="container">
+      <h2 class="section-title">A História</h2>
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-7">
+          <p>
+            <strong>Overlord</strong> é um anime baseado na light novel de Kugane Maruyama.
+            A trama começa em 2126, quando o MMORPG Yggdrasil anuncia o encerramento dos servidores.
+          </p>
+          <p>
+            Momonga, líder do guild Ainz Ooal Gown, decide ficar logado até o último segundo.
+            Mas quando o relógio zera, ele não é desconectado: continua preso no jogo, agora
+            no corpo de um esqueleto, com todos os NPCs de Nazarick ganhando vida própria.
+          </p>
+          <p>
+            Sem saber se existe um caminho de volta, ele assume a identidade de Ainz Ooal Gown
+            e passa a explorar esse novo mundo, onde seus poderes são muito superiores aos
+            dos habitantes locais.
+          </p>
+        </div>
+        <div class="col-lg-5">
+          <div class="row g-3">
+            <div class="col-6"><div class="stat-box"><div class="numero">4</div><div class="rotulo">Temporadas</div></div></div>
+            <div class="col-6"><div class="stat-box"><div class="numero">52</div><div class="rotulo">Episódios</div></div></div>
+            <div class="col-6"><div class="stat-box"><div class="numero">2015</div><div class="rotulo">Estreia</div></div></div>
+            <div class="col-6"><div class="stat-box"><div class="numero">Madhouse</div><div class="rotulo">Estúdio</div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="personagens">
+    <div class="container">
+      <h2 class="section-title">Personagens</h2>
+      <div class="row g-3 mb-3">
+        <div class="col-lg-7">
+          <button class="filtro-btn ativo" data-faccao="todos">Todos</button>
+          <button class="filtro-btn" data-faccao="nazarick">Nazarick</button>
+          <button class="filtro-btn" data-faccao="humano">Humanos</button>
+        </div>
+        <div class="col-lg-5">
+          <input type="text" id="busca" class="form-control" placeholder="Buscar pelo nome..." autocomplete="off">
+        </div>
+      </div>
+      <p id="contador" class="text-muted small"></p>
+      <div class="row g-4" id="grid-personagens"></div>
+    </div>
+  </section>
+
+  <section id="frases">
+    <div class="container">
+      <h2 class="section-title">Frase do Momento</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="quote-box">
+            <p class="quote-text" id="frase-texto">Clique no botão abaixo...</p>
+            <p class="quote-author" id="frase-autor">Overlord</p>
+            <button class="btn btn-warning" id="btn-frase">Sortear frase</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="temporadas">
+    <div class="container">
+      <h2 class="section-title">Temporadas</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="temporada">
+            <div class="ano">2015</div>
+            <h3>1ª Temporada</h3>
+            <p>13 episódios. Momonga acorda em Nazarick e descobre o novo mundo.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="temporada">
+            <div class="ano">2017</div>
+            <h3>2ª Temporada</h3>
+            <p>13 episódios. A expansão do domínio e a chegada dos Lagartos.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="temporada">
+            <div class="ano">2018</div>
+            <h3>3ª Temporada</h3>
+            <p>13 episódios. Conflitos contra o Reino e o Massacre de Katze.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="temporada">
+            <div class="ano">2022</div>
+            <h3>4ª Temporada</h3>
+            <p>13 episódios. A ascensão do Reino Feiticeiro e a política dos Reinos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const personagens = [
+      { nome: "Ainz Ooal Gown", titulo: "Rei Feiticeiro", faccao: "nazarick", foto: "ainz.jpg", emoji: "💀", cor: "#3a2a5a", desc: "Antigo jogador Momonga. Preso no corpo de um esqueleto, governa a Grande Tumba de Nazarick." },
+      { nome: "Albedo", titulo: "Supervisora dos Guardiões", faccao: "nazarick", foto: "albedo.jpg", emoji: "🖤", cor: "#3a1a2e", desc: "Demônio de pura lealdade. Comanda os guardiões de Nazarick e é devota absoluta de Ainz." },
+      { nome: "Shalltear Bloodfallen", titulo: "Guardiã dos Primeiros Andares", faccao: "nazarick", foto: "shalltear.jpg", emoji: "🩸", cor: "#3a0a14", desc: "Vampira e uma das combatentes mais poderosas de Nazarick." },
+      { nome: "Demiurgo", titulo: "Guardião do 7º Andar", faccao: "nazarick", foto: "demiurge.jpg", emoji: "😈", cor: "#2f0d0d", desc: "Demônio estrategista. Inteligente, cruel e responsável pelas operações mais sombrias." },
+      { nome: "Cocytus", titulo: "Guardião do 5º Andar", faccao: "nazarick", foto: "cocytus.jpg", emoji: "❄️", cor: "#0a2a3a", desc: "Guerreiro inseto do gelo. Mestre no combate com armas e obcecado por honra." },
+      { nome: "Aura Bella Fiora", titulo: "Guardiã do 6º Andar", faccao: "nazarick", foto: "aura.jpg", emoji: "🏹", cor: "#1a3a1a", desc: "Elfa negra domadora de feras. Irmã gêmea de Mare." },
+      { nome: "Mare Bello Fiore", titulo: "Guardião do 6º Andar", faccao: "nazarick", foto: "mare.jpg", emoji: "🌿", cor: "#1a3a2a", desc: "Elfo negro druida, irmão gêmeo de Aura. Controla a natureza." },
+      { nome: "Sebas Tian", titulo: "Mordomo de Nazarick", faccao: "nazarick", foto: "sebas.jpg", emoji: "🎩", cor: "#2a2a2a", desc: "Mordomo leal de Ainz. Disfarçado de humano, investiga o mundo exterior." },
+      { nome: "Gazef Stronoff", titulo: "Guerreiro do Reino", faccao: "humano", foto: "gazef.jpg", emoji: "⚔️", cor: "#3a2f0f", desc: "O guerreiro mais forte do Reino. Leal ao rei e disposto a morrer por seus princípios." },
+      { nome: "Climb", titulo: "Guarda da Princesa", faccao: "humano", foto: "climb.jpg", emoji: "🛡️", cor: "#1a2a4a", desc: "Jovem guarda dedicado à Princesa Renner. Fraco, mas com vontade inabalável." },
+      { nome: "Enri Emmot", titulo: "Líder da Vila de Carne", faccao: "humano", foto: "enri.webp", emoji: "🌾", cor: "#3a2a1a", desc: "Camponesa que se torna líder de sua vila após ser salva por Ainz." },
+      { nome: "Nfirea Bareare", titulo: "Boticário", faccao: "humano", foto: "nfirea.jpg", emoji: "🧪", cor: "#1a3a3a", desc: "Jovem boticário de talento raro, capaz de criar poções únicas." }
+    ];
+
+    const grid = document.getElementById("grid-personagens");
+    const busca = document.getElementById("busca");
+    const contador = document.getElementById("contador");
+    const botoesFiltro = document.querySelectorAll(".filtro-btn");
+    let filtroAtual = "todos";
+
+    function renderizar() {
+      const termo = busca.value.toLowerCase().trim();
+      const lista = personagens.filter(function (p) {
+        const okFaccao = (filtroAtual === "todos" || p.faccao === filtroAtual);
+        const okBusca = p.nome.toLowerCase().includes(termo);
+        return okFaccao && okBusca;
+      });
+
+      if (lista.length === 0) {
+        grid.innerHTML = '<div class="col-12 text-center py-4 text-muted">Nenhum personagem encontrado.</div>';
+        contador.textContent = "";
+        return;
+      }
+
+      grid.innerHTML = lista.map(function (p) {
+        const etiqueta = (p.faccao === "nazarick") ? "Nazarick" : "Humano";
+        return `
+          <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+            <div class="char-card">
+              <div class="char-top" style="background:${p.cor}">
+                <span class="emoji-fallback">${p.emoji}</span>
+                <img src="${p.foto}" alt="${p.nome}" class="foto-char" onerror="this.style.display='none'">
+                <span class="char-badge">${etiqueta}</span>
+              </div>
+              <div class="p-3">
+                <h3>${p.nome}</h3>
+                <p class="titulo">${p.titulo}</p>
+                <p class="desc">${p.desc}</p>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      contador.textContent = "Mostrando " + lista.length + " personagem(ns).";
+    }
+
+    botoesFiltro.forEach(function (botao) {
+      botao.addEventListener("click", function () {
+        botoesFiltro.forEach(function (b) { b.classList.remove("ativo"); });
+        botao.classList.add("ativo");
+        filtroAtual = botao.dataset.faccao;
+        renderizar();
+      });
+    });
+
+    busca.addEventListener("input", renderizar);
+
+    const frases = [
+      { texto: "Não existe bem nem mal. Existe apenas poder.", autor: "Ainz Ooal Gown" },
+      { texto: "Se você quer algo, precisa tomar. Esse é o caminho dos fortes.", autor: "Ainz Ooal Gown" },
+      { texto: "Eu sirvo ao meu mestre, e isso é tudo o que importa.", autor: "Albedo" },
+      { texto: "A lealdade é a maior das virtudes.", autor: "Sebas Tian" },
+      { texto: "Nazarick é minha casa, e eu a protegerei com a minha vida.", autor: "Shalltear Bloodfallen" },
+      { texto: "A estratégia sempre vence a força bruta.", autor: "Demiurgo" },
+      { texto: "Fortalecer-se é a única forma de sobreviver neste mundo.", autor: "Cocytus" },
+      { texto: "Enquanto eu existir, a Grande Tumba de Nazarick jamais cairá.", autor: "Ainz Ooal Gown" }
+    ];
+
+    const fraseTexto = document.getElementById("frase-texto");
+    const fraseAutor = document.getElementById("frase-autor");
+    let indiceAtual = -1;
+
+    function sortearFrase() {
+      let novo;
+      do {
+        novo = Math.floor(Math.random() * frases.length);
+      } while (novo === indiceAtual && frases.length > 1);
+      indiceAtual = novo;
+      fraseTexto.textContent = '"' + frases[novo].texto + '"';
+      fraseAutor.textContent = "- " + frases[novo].autor;
+    }
+
+    document.getElementById("btn-frase").addEventListener("click", sortearFrase);
+
+    renderizar();
+    sortearFrase();
+  </script>
+</body>
+</html>
